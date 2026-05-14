@@ -1,0 +1,8 @@
+﻿*.exe
+*.pdb
+*.db
+*.vsidx
+*.wsuo
+*.sqlite
+.vs/
+passwords.txt
